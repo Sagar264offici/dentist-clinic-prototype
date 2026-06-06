@@ -1,8 +1,8 @@
 import {
+    Camera,
     CheckCircle2,
-    Github,
-    Instagram,
-    Linkedin,
+    ExternalLink,
+    GitBranch,
     Mail,
     MapPin,
     Stethoscope,
@@ -235,7 +235,7 @@ function Footer() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 rounded-2xl border border-slate-800 bg-slate-900/80 px-4 py-3 text-sm text-slate-200 transition hover:border-teal-400 hover:text-white"
               >
-                <Linkedin className="w-5 h-5 text-teal-400" />
+                <ExternalLink className="w-5 h-5 text-teal-400" />
                 linkedin.com/in/sagarakanoone
               </a>
               <a
@@ -244,7 +244,7 @@ function Footer() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 rounded-2xl border border-slate-800 bg-slate-900/80 px-4 py-3 text-sm text-slate-200 transition hover:border-teal-400 hover:text-white"
               >
-                <Github className="w-5 h-5 text-teal-400" />
+                <GitBranch className="w-5 h-5 text-teal-400" />
                 github.com/Sagar264offici
               </a>
               <a
@@ -253,7 +253,7 @@ function Footer() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 rounded-2xl border border-slate-800 bg-slate-900/80 px-4 py-3 text-sm text-slate-200 transition hover:border-teal-400 hover:text-white"
               >
-                <Instagram className="w-5 h-5 text-teal-400" />
+                <Camera className="w-5 h-5 text-teal-400" />
                 instagram.com/multiverse.sagar
               </a>
             </div>
