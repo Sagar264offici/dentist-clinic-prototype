@@ -1,4 +1,12 @@
-import { Stethoscope } from "lucide-react";
+import {
+    CheckCircle2,
+    Github,
+    Instagram,
+    Linkedin,
+    Mail,
+    MapPin,
+    Stethoscope,
+} from "lucide-react";
 
 const QUICK_LINKS = [
   { label: "Home", href: "#home" },
@@ -180,61 +188,74 @@ function Footer() {
 
         {/* Developer Info */}
         <div className="border-t border-slate-800 pt-10 mt-10 grid grid-cols-1 md:grid-cols-2 gap-8">
-          <div className="space-y-3">
-            <h3 className="text-sm font-bold text-white uppercase tracking-wider">
-              Designed & Developed by
-            </h3>
-            <p className="text-sm font-light leading-relaxed text-slate-400">
-              Sagar Pathak
-              <span className="block mt-1 text-slate-300 font-medium">
-                Frontend Developer & UI/UX Designer
-              </span>
+          <div className="rounded-3xl bg-slate-950/80 border border-slate-800 p-8 space-y-6 shadow-xl shadow-slate-950/20">
+            <div className="flex items-center justify-between gap-4">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-widest text-teal-400">
+                  Designed & Developed by
+                </p>
+                <h3 className="mt-3 text-2xl font-serif-heading font-bold text-white">
+                  Sagar Pathak
+                </h3>
+                <p className="mt-2 text-sm text-slate-300 font-medium">
+                  Frontend Developer & UI/UX Designer
+                </p>
+              </div>
+              <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-teal-500/15 text-teal-400">
+                <CheckCircle2 className="w-7 h-7" />
+              </div>
+            </div>
+
+            <p className="text-sm text-slate-400 leading-relaxed">
+              Crafting polished digital experiences for modern businesses with
+              React, responsive interfaces, portfolio sites, and custom web
+              apps.
             </p>
-            <p className="text-sm font-light leading-relaxed text-slate-400">
-              Specializing in React development, modern responsive websites,
-              business websites, portfolio websites, and custom web
-              applications.
-            </p>
+
+            <div className="grid grid-cols-1 gap-3 text-sm text-slate-300">
+              <div className="flex items-start gap-3">
+                <MapPin className="w-5 h-5 text-teal-400 mt-1" />
+                <span>Rishikesh, Uttarakhand, India</span>
+              </div>
+              <div className="flex items-start gap-3">
+                <Mail className="w-5 h-5 text-teal-400 mt-1" />
+                <span>nooneisusingthismail@gmail.com</span>
+              </div>
+            </div>
           </div>
 
-          <div className="space-y-3">
-            <h3 className="text-sm font-bold text-white uppercase tracking-wider">
-              Contact & Connect
+          <div className="rounded-3xl bg-slate-950/80 border border-slate-800 p-8 shadow-xl shadow-slate-950/20">
+            <h3 className="text-sm font-semibold uppercase tracking-widest text-teal-400 mb-6">
+              Connect with me
             </h3>
-            <div className="grid grid-cols-1 gap-2 text-sm font-light text-slate-400">
-              <a
-                href="mailto:nooneisusingthismail@gmail.com"
-                className="hover:text-teal-400 break-all"
-              >
-                Email: nooneisusingthismail@gmail.com
-              </a>
+            <div className="grid gap-4">
               <a
                 href="https://www.linkedin.com/in/sagarakanoone/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-teal-400 break-all"
+                className="inline-flex items-center gap-3 rounded-2xl border border-slate-800 bg-slate-900/80 px-4 py-3 text-sm text-slate-200 transition hover:border-teal-400 hover:text-white"
               >
-                LinkedIn: linkedin.com/in/sagarakanoone
+                <Linkedin className="w-5 h-5 text-teal-400" />
+                linkedin.com/in/sagarakanoone
               </a>
               <a
                 href="https://github.com/Sagar264offici/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-teal-400 break-all"
+                className="inline-flex items-center gap-3 rounded-2xl border border-slate-800 bg-slate-900/80 px-4 py-3 text-sm text-slate-200 transition hover:border-teal-400 hover:text-white"
               >
-                GitHub: github.com/Sagar264offici
+                <Github className="w-5 h-5 text-teal-400" />
+                github.com/Sagar264offici
               </a>
               <a
                 href="https://instagram.com/multiverse.sagar"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-teal-400 break-all"
+                className="inline-flex items-center gap-3 rounded-2xl border border-slate-800 bg-slate-900/80 px-4 py-3 text-sm text-slate-200 transition hover:border-teal-400 hover:text-white"
               >
-                Instagram: instagram.com/multiverse.sagar
+                <Instagram className="w-5 h-5 text-teal-400" />
+                instagram.com/multiverse.sagar
               </a>
-              <span className="text-slate-500">
-                Location: Rishikesh, Uttarakhand, India
-              </span>
             </div>
           </div>
         </div>
